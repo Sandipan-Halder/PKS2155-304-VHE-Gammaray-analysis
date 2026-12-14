@@ -1,0 +1,22 @@
+name: vhe-praktikum
+channels:
+  - defaults
+dependencies:
+  - astropy=7.2
+  - python=3.12
+  - pyyaml=6.0
+  - ipython=9.11
+  - requests
+  - click=8.2
+  - gammapy=2.1
+  - scipy=1.17
+  - iminuit=2.32
+  - matplotlib=3.10
+  - tqdm
+  - numpy=2.4
+  - regions=0.10
+  - ipykernel
+  - jupyterlab=4.5
+  - pandas=3.0
+variables:
+  PYTHONNOUSERSITE: '1'

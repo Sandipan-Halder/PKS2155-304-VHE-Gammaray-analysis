@@ -1,0 +1,51 @@
+datasets:
+-   name: '33787'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33787.fits
+-   name: '33788'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33788.fits
+-   name: '33789'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33789.fits
+-   name: '33790'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33790.fits
+-   name: '33791'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33791.fits
+-   name: '33792'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33792.fits
+-   name: '33793'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33793.fits
+-   name: '33794'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33794.fits
+-   name: '33795'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33795.fits
+-   name: '33796'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33796.fits
+-   name: '33797'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33797.fits
+-   name: '33798'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33798.fits
+-   name: '33799'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33799.fits
+-   name: '33800'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33800.fits
+-   name: '33801'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs33801.fits
+metadata:
+    creator: Gammapy 2.1
+    date: '2026-12-13T17:32:17.165945'
+    origin: null
+checksum: 56cc045c8b66f8c0d3e40c2cd2ebbf8b

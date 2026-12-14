@@ -1,0 +1,24 @@
+datasets:
+-   name: '47802'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47802.fits
+-   name: '47803'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47803.fits
+-   name: '47804'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47804.fits
+-   name: '47827'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47827.fits
+-   name: '47828'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47828.fits
+-   name: '47829'
+    type: SpectrumDatasetOnOff
+    filename: pha_obs47829.fits
+metadata:
+    creator: Gammapy 2.1
+    date: '2026-12-13T17:32:17.649525'
+    origin: null
+checksum: bbbc971360b31c100e1b003b9403fd1e

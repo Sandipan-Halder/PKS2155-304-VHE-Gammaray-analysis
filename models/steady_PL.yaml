@@ -1,0 +1,32 @@
+components:
+-   name: PL
+    type: SkyModel
+    spectral:
+        type: CompoundSpectralModel
+        model1:
+            type: PowerLawSpectralModel
+            parameters:
+            -   name: index
+                value: 2.6486982431789943
+                error: 0.25999370755282997
+            -   name: amplitude
+                value: 1.236435370319353e-11
+                unit: TeV-1 s-1 cm-2
+                error: 1.769859064045437e-12
+            -   name: reference
+                value: 1.0
+                unit: TeV
+        model2:
+            type: EBLAbsorptionNormSpectralModel
+            parameters:
+            -   name: redshift
+                value: 0.11599999999999999
+            -   name: alpha_norm
+                value: 1.0
+            filename: /Users/sandipanhalder/gammapy-datasets/2.1/ebl/ebl_saldana-lopez_2021.fits.gz
+        operator: mul
+covariance: steady_PL_covariance.dat
+metadata:
+    creator: Gammapy 2.1
+    date: '2026-12-13T17:33:39.327174'
+    origin: null

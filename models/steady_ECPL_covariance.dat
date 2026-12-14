@@ -1,0 +1,8 @@
+|                      Parameters |                       0 |                       1 |   2 |                     3 |   4 |   5 |   6 |
+|      ECPL.spectral.model1.index |      0.7740492006730253 | -1.4284084104211232e-11 | 0.0 |   -0.6596405367302705 | 0.0 | 0.0 | 0.0 |
+|  ECPL.spectral.model1.amplitude | -1.4284084104211232e-11 |  2.8426132352146054e-22 | 0.0 | 1.319578343396233e-11 | 0.0 | 0.0 | 0.0 |
+|  ECPL.spectral.model1.reference |                     0.0 |                     0.0 | 0.0 |                   0.0 | 0.0 | 0.0 | 0.0 |
+|    ECPL.spectral.model1.lambda_ |     -0.6596405367302705 |   1.319578343396233e-11 | 0.0 |    0.6280280142798126 | 0.0 | 0.0 | 0.0 |
+|      ECPL.spectral.model1.alpha |                     0.0 |                     0.0 | 0.0 |                   0.0 | 0.0 | 0.0 | 0.0 |
+|   ECPL.spectral.model2.redshift |                     0.0 |                     0.0 | 0.0 |                   0.0 | 0.0 | 0.0 | 0.0 |
+| ECPL.spectral.model2.alpha_norm |                     0.0 |                     0.0 | 0.0 |                   0.0 | 0.0 | 0.0 | 0.0 |

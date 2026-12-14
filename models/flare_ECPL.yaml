@@ -1,0 +1,38 @@
+components:
+-   name: ECPL
+    type: SkyModel
+    spectral:
+        type: CompoundSpectralModel
+        model1:
+            type: ExpCutoffPowerLawSpectralModel
+            parameters:
+            -   name: index
+                value: 2.054534197409503
+                error: 0.07964150203315669
+            -   name: amplitude
+                value: 5.786971638964536e-10
+                unit: TeV-1 s-1 cm-2
+                error: 6.120479516367977e-11
+            -   name: reference
+                value: 1.0
+                unit: TeV
+            -   name: lambda_
+                value: 0.7575857666035652
+                unit: TeV-1
+                error: 0.09266822802686797
+            -   name: alpha
+                value: 1.0
+        model2:
+            type: EBLAbsorptionNormSpectralModel
+            parameters:
+            -   name: redshift
+                value: 0.11599999999999999
+            -   name: alpha_norm
+                value: 1.0
+            filename: /Users/sandipanhalder/gammapy-datasets/2.1/ebl/ebl_saldana-lopez_2021.fits.gz
+        operator: mul
+covariance: flare_ECPL_covariance.dat
+metadata:
+    creator: Gammapy 2.1
+    date: '2026-12-13T17:32:51.114806'
+    origin: null

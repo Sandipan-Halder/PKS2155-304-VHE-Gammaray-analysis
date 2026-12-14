@@ -1,0 +1,6 @@
+|                    Parameters |                      0 |                      1 |   2 |   3 |   4 |
+|      PL.spectral.model1.index |  0.0004810056319065819 | -6.366415893924036e-14 | 0.0 | 0.0 | 0.0 |
+|  PL.spectral.model1.amplitude | -6.366415893924036e-14 | 1.5994485191677927e-23 | 0.0 | 0.0 | 0.0 |
+|  PL.spectral.model1.reference |                    0.0 |                    0.0 | 0.0 | 0.0 | 0.0 |
+|   PL.spectral.model2.redshift |                    0.0 |                    0.0 | 0.0 | 0.0 | 0.0 |
+| PL.spectral.model2.alpha_norm |                    0.0 |                    0.0 | 0.0 | 0.0 | 0.0 |
